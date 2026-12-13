@@ -1,0 +1,6 @@
+{
+  "name": "VELORA",
+  "description": "Curated modern design objects, timepieces, architectural lighting, fragrance, and leather goods.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
